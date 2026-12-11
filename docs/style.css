@@ -1,0 +1,20 @@
+:root{--g:#1f4a33;--g2:#2f6b4a;--cream:#f7f2e6;--gold:#c99a3b;--ink:#1d2420}
+*{box-sizing:border-box}body{margin:0;font:17px/1.65 Georgia,'Times New Roman',serif;color:var(--ink);background:#fbfaf6}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:14px 20px;background:var(--g)}
+header a{color:var(--cream);text-decoration:none;font-family:system-ui,sans-serif}.brand{font-weight:700;font-size:20px}nav a{margin-left:18px;font-size:15px}
+.disc{margin:0;padding:6px 20px;background:#eef2ea;font:13px system-ui,sans-serif;color:#44513f}
+main{max-width:760px;margin:0 auto;padding:24px 20px 40px}h1{font-size:34px;line-height:1.2;color:var(--g);margin:.2em 0 .4em}
+h2{color:var(--g2);font-family:system-ui,sans-serif;font-size:21px;margin-top:1.8em}.kicker{font:600 13px system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0}
+table{border-collapse:collapse;width:100%;font-size:15px}td{border-bottom:1px solid #dfe5dc;padding:8px 6px;vertical-align:top}td:first-child{width:34%}
+blockquote{border-left:4px solid var(--gold);margin:1em 0;padding:.4em 1em;background:var(--cream)}
+a{color:var(--g2)}.tools,.book{background:var(--cream);border:1px solid #e4dcc7;border-radius:12px;padding:16px 20px;margin:28px 0}
+.tools h3,.book h3{margin:.1em 0 .4em;font-family:system-ui,sans-serif;color:var(--g)}.tools li{margin:.4em 0}
+.book{display:flex;gap:18px;align-items:flex-start}.book img{border-radius:6px;box-shadow:0 2px 8px #0003}
+.btn{display:inline-block;background:var(--g);color:#fff;padding:9px 16px;border-radius:8px;text-decoration:none;font:600 15px system-ui}
+.more{font-style:italic;color:#5a6658}.pn{display:flex;justify-content:space-between;margin-top:40px;font-family:system-ui}
+.hero{background:var(--cream);border-radius:14px;padding:22px 24px}.cases{list-style:none;padding:0}.cases li{margin:.35em 0}
+.cases a{display:block;padding:10px 14px;border:1px solid #dfe5dc;border-radius:10px;background:#fff;text-decoration:none;color:var(--ink)}
+.cases a:hover{border-color:var(--g2)}.cases span{font:600 12px system-ui;color:var(--gold);margin-right:8px;text-transform:uppercase}
+.tool{border-bottom:1px solid #e3e7df;padding-bottom:14px}.used{font-size:14px;color:#55624f}
+footer{background:#eef2ea;padding:18px 20px;font:13px/1.5 system-ui,sans-serif;color:#44513f;text-align:center}
+@media(max-width:600px){h1{font-size:27px}.book{flex-direction:column}nav a{margin-left:12px}}
