@@ -1,7 +1,7 @@
 import re, markdown, shutil, os, html, json
 from urllib.parse import quote_plus
 SRC='/home/claude/drfern/book.md'
-TAG='whatifatlas-20'
+TAG='drfernsite-20'
 OUT='/home/claude/site/docs'
 shutil.rmtree(OUT,ignore_errors=True); os.makedirs(OUT)
 txt=open(SRC).read()
