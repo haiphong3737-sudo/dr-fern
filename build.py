@@ -6,7 +6,7 @@ OUT='/home/claude/site/docs'
 shutil.rmtree(OUT,ignore_errors=True); os.makedirs(OUT)
 txt=open(SRC).read()
 def amz(q): return f'https://www.amazon.com/s?k={quote_plus(q)}&tag={TAG}'
-BOOK=amz("Dr. Fern's Plant Clinic Hai Phong Nguyen")
+BOOK=f'https://www.amazon.com/dp/B0HV56FLNJ?tag={TAG}'  # Kindle edition (colour photos); paperback ASIN B0HW2VWSB1
 TOOLS={
  'meter':('Soil moisture meter','soil moisture meter for houseplants','A probe that reads moisture deeper in the pot than your finger can reach. Handy for big pots and for plants you tend to overwater. Treat the reading as a second opinion, not the boss.'),
  'pots':('Pots with drainage holes','plastic plant pots with drainage holes','The single cheapest fix for soggy roots. Pick a size only 1–2 inches wider than the root ball.'),
